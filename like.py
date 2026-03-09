@@ -1,4 +1,4 @@
-from flask import Flask, jsonify
+from like import Flask, jsonify
 from flask_cors import CORS
 
 app = Flask(__name__)
@@ -28,4 +28,5 @@ def get_likes(menu):
 
 
 if __name__ == "__main__":
+
     app.run(debug=True)
