@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<title>BAJAY</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<h2>BAJAY</h2>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#order">Order Menu</a></li>
+<li><a href="#bahan">Bahan</a></li></a>
+<a href="https://wa.me/6281383873484?text=Halo%20saya%20ingin%20memesan%20takjil" 
+class="wa-float" 
+target="_blank">
+
+<img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" class="wa-float-icon">
+
+</a>
+</ul>
+<div class="cart-icon">
+
+🛒 <span id="cart-count">0</span>
+
+</div>
+
+</nav>
+
+<section id="home" class="hero">
+    <div class="takjil-preview">
+
+<img src="img/puding.png" class="takjil-img">
+<img src="img/roti.png" class="takjil-img">
+<img src="img/Screenshot 2026-03-09 134155.png" class="takjil-img">
+<img src="img/Screenshot 2026-03-09 134201.png" class="takjil-img">
+<img src="img/Screenshot 2026-03-09 134519.png" class="takjil-img">
+
+</div>
+<h1 class="judul-utama">
+Takjil <span>Ramadhan</span>
+</h1>
+
+<h2 class="ramadhan-edition">
+Ramadhan Edition
+</h2>
+
+<p class="subtext">
+Berbagai menu takjil segar untuk berbuka puasa
+</p>
+
+<button onclick="menu()">Lihat Menu</button>
+
+</section>
+
+
+<section id="menu" class="menu-section">
+
+<h2 class="menu-title">Menu Takjil</h2>
+
+<div class="menu-container">
+
+<div class="menu-card">
+<div class="menu-img">
+<img src="img/puding.png">
+</div>
+<div class="menu-info">
+<h3>Pudding Coklat Regal</h3>
+<p>hidangan penutup yang manis yang terbuat dari pudding coklat yang lembut,yang dipadukan dengan biskuit regal.sehingga menghasilkan rasa coklat yang creamy🍫🍮</p>
+</div>
+</div>
+
+<div class="menu-card">
+<div class="menu-img">
+<img src="img/roti.png">
+</div>
+<div class="menu-info">
+<h3>Setup Roti Keju</h3>
+<p>Setup roti keju adalah dessert manis berlapis yang dibuat dari roti, krim susu lembut, dan taburan keju, sehingga menghasilkan rasa creamy, manis, dan gurih yang lezat. 🧀🍞✨</p>
+</div>
+</div>
+
+<div class="menu-card">
+<div class="menu-img">
+<img src="img/Screenshot 2026-03-09 134155.png">
+</div>
+<div class="menu-info">
+<h3>Cappucino Sago</h3>
+<p>Cappuccino sago adalah minuman manis yang memadukan rasa kopi cappuccino dengan butiran sagu lembut, menghasilkan sensasi creamy, manis, dan sedikit kenyal yang menyegarkan. ☕🧋✨</p>
+</div>
+</div>
+
+<div class="menu-card">
+<div class="menu-img">
+<img src="img/Screenshot 2026-03-09 134201.png">
+</div>
+<div class="menu-info">
+<h3>Ice Lemon Tea</h3>
+<p>Ice lemon tea adalah minuman teh dingin yang dipadukan dengan perasan atau irisan lemon, menghasilkan rasa segar, sedikit asam, dan manis yang cocok diminum saat cuaca panas. 🍋🧊🍹
+</p>
+</div>
+</div>
+
+<div class="menu-card">
+<div class="menu-img">
+<img src="img/Screenshot 2026-03-09 134519.png">
+</div>
+<div class="menu-info">
+<h3>Es Kuwut</h3>
+<p>Es kuwut adalah minuman khas Bali yang terbuat dari campuran kelapa muda, melon atau timun, biji selasih, air jeruk nipis, dan es. Rasanya segar, sedikit asam, dan sangat cocok diminum saat cuaca panas. 🥥🍈🧊</p>
+</div>
+</div>
+
+</div>
+
+</section>
+<section id="order" class="order-section">
+
+<section id="order" class="order-section">
+
+<h2>Order Menu</h2>
+
+<div class="order-container">
+
+<div class="food-card">
+
+<img src="img/puding.png">
+
+<h3>Pudding Coklat Regal</h3>
+
+<p class="price">Rp 8.000</p>
+
+<div class="food-buttons">
+
+<button onclick="likeMenu('kolak',this)" class="like-btn">
+❤️ <span class="like-count">0</span>
+</button>
+
+
+<button class="cart-btn">Tambah ke Keranjang</button>
+
+</div>
+
+</div>
+
+
+<div class="food-card">
+
+<img src="img/roti.png">
+
+<h3>Setup Roti Keju</h3>
+
+<p class="price">Rp 8.000</p>
+
+<div class="food-buttons">
+
+<button onclick="likeMenu('kolak',this)" class="like-btn">
+❤️ <span class="like-count">0</span>
+</button>
+
+<button class="cart-btn">Tambah ke Keranjang</button>
+
+</div>
+
+</div>
+
+
+<div class="food-card">
+
+<img src="img/Screenshot 2026-03-09 134155.png">
+
+<h3>Cappucino Sago</h3>
+
+<p class="price">Rp 5.000</p>
+
+<div class="food-buttons">
+
+<button onclick="likeMenu('kolak',this)" class="like-btn">
+❤️ <span class="like-count">0</span>
+</button>
+
+<button class="cart-btn">Tambah ke Keranjang</button>
+
+</div>
+
+</div>
+
+
+<div class="food-card">
+
+<img src="img/Screenshot 2026-03-09 134201.png">
+
+<h3>Ice Lemon Tea</h3>
+
+<p class="price">Rp 5.000</p>
+
+<div class="food-buttons">
+
+<button onclick="likeMenu('kolak',this)" class="like-btn">
+❤️ <span class="like-count">0</span>
+</button>
+
+<button class="cart-btn">Tambah ke Keranjang</button>
+
+</div>
+
+</div>
+<div class="food-card">
+
+<img src="img/Screenshot 2026-03-09 134519.png">
+
+<h3>Es Kuwut</h3>
+
+<p class="price">Rp 5.000</p>
+
+<div class="food-buttons">
+
+<button onclick="likeMenu('kolak',this)" class="like-btn">
+❤️ <span class="like-count">0</span>
+</button>
+
+<button class="cart-btn">Tambah ke Keranjang</button>
+
+</div>
+
+</div>
+
+
+</section>
+
+
+<section id="bahan" class="bahan">
+
+<h2>Bahan Pembuatan Takjil</h2>
+
+<div class="bahan-container">
+
+<div class="bahan-card">
+<h3>Pudding Coklat Regal</h3>
+<ul>
+<li>Bubuk puding coklat</li>
+<li>Susu cair</li>
+<li>Gula</li>
+<li>Biskuit Regal</li>
+<li>Air</li>
+</ul>
+</div>
+
+<div class="bahan-card">
+<h3>Setup Roti Keju</h3>
+<ul>
+<li>Roti Tawar</li>
+<li>Susu Cair</li>
+<li>Keju</li>
+<li>Gula</li>
+</ul>
+</div>
+
+<div class="bahan-card">
+<h3>Cappucino Sago</h3>
+<ul>
+<li>Bubuk Cappucino</li>
+<li>Sagu mutiara </li>
+<li>Tempe</li>
+<li>Susu Mutiara</li>
+<li>Pudding Coklat</li>
+<li>Es batu</li>
+</ul>
+</div>
+
+<div class="bahan-card">
+<h3>Ice Lemon Tea</h3>
+<ul>
+<li>Teh</li>
+<li>Lemon</li>
+<li>Gula</li>
+<li>Air</li>
+<li>Es batu</li>
+</ul>
+</div>
+<div class="bahan-card">
+<h3>Es kuwut</h3>
+<ul>
+<li>Melon atau timun serut</li>
+<li>Biji selasih</li>
+<li>Gula</li>
+<li>Jeruk nipis</li>
+<li>Es batu</li>
+</ul>
+</div>
+<br>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
